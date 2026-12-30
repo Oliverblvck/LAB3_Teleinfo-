@@ -30,7 +30,6 @@ LAB3_Teleinfo-/
 - Une webcam fonctionnelle
 - Windows ou un environnement compatible avec les bibliothèques utilisées
 
-
 ## Installation (Sous Windows PowerShell)
 ### 1. Cloner le dépôt
 git clone https://github.com/Oliverblvck/LAB3_Teleinfo-.git
@@ -44,8 +43,6 @@ py -3.10 -m venv .venv
 
 ### 4. Installer les dépendances
 python -m pip install -r requirements.txt
-
-
 
 ## Exécution du projet
 Le serveur et le client doivent être lancés dans deux terminaux (fenetres Powershell) distincts.
@@ -78,7 +75,7 @@ Le fonctionnement repose sur les étapes suivantes :
 ## Bibliothèques principales
 
 | Bibliothèque | Rôle |
-
+|---|---|
 | aiortc | Gestion de la communication WebRTC |
 | aioice | Gestion de la connectivité ICE |
 | OpenCV | Capture et affichage vidéo |
@@ -87,8 +84,22 @@ Le fonctionnement repose sur les étapes suivantes :
 | PyOpenSSL | Fonctions cryptographiques utilisées par aiortc |
 
 ## Important
- La version `cryptography==50.0.2` est conservée dans `requirements.txt`, car elle fait partie de la configuration validée pour ce projet.
+La version `cryptography==50.0.2` est conservée dans `requirements.txt`, car elle fait partie de la configuration validée pour ce projet.
+
+## Captures de démonstration
+
+Les captures suivantes illustrent le démarrage du serveur, le démarrage du client ainsi que l'envoi et la réception du flux vidéo.
+
+### Démarrage du serveur
+![Démarrage du serveur](captures_demonstrations/demarrage_serveur.png)
+
+### Démarrage du client
+![Démarrage du client](captures_demonstrations/demarrage_client.png)
+
+### Envoi et réception du flux vidéo
+![Envoi et réception du flux vidéo](captures_demonstrations/envoi_et_reception_flux.png)
 
 ## Auteur
 Messan Olivier ANIMAKA
+
 Projet réalisé dans le cadre du laboratoire de téléinformatique (LAB3 UQAR-2026)
